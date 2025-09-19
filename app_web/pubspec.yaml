@@ -1,0 +1,44 @@
+name: app_web
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Íconos para iOS y Android
+  cupertino_icons: ^1.0.8
+
+  # Manejo de rutas y navegación avanzada (opcional)
+  get: ^4.6.5
+
+  # Manejo de estado sencillo (opcional)
+  provider: ^6.0.5
+
+  # Peticiones HTTP para consumo de APIs
+  http: ^0.13.6
+
+  # Caché simple para imágenes y datos (opcional)
+  cached_network_image: ^3.2.3
+
+  # Animaciones (opcional)
+  flutter_spinkit: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets si llegas a usar imágenes locales, descomenta y agrega rutas
+  # assets:
+  #   - assets/images/senati_logo.png
